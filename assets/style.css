@@ -429,7 +429,7 @@ a:focus-visible, [tabindex]:focus-visible{outline:2px solid var(--accent-hover);
 .cert-card .cert-issuer{color:var(--ink-muted); font-size:11px;}
 
 /* Contact */
-.contact-icons{display:flex; gap:14px; margin-bottom:22px;}
+.contact-icons{display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:14px; margin-bottom:22px;}
 .contact-icon{
   display:flex; align-items:center; justify-content:center;
   width:52px; height:52px; border-radius:12px;
@@ -450,7 +450,7 @@ a:focus-visible, [tabindex]:focus-visible{outline:2px solid var(--accent-hover);
   background:var(--accent-heading); color:var(--bg);
   font-weight:700; font-size:15px; text-decoration:none;
   border:1px solid var(--accent-heading);
-  box-shadow:0 4px 16px var(--shadow), 0 0 0 1px color-mix(in srgb, var(--accent-heading) 30%, transparent);
+  box-shadow:0 4px 16px var(--shadow), 0 0 32px 6px color-mix(in srgb, var(--accent-heading) 35%, transparent);
   transition:transform .15s ease, box-shadow .15s ease, opacity .15s ease;
 }
 .resume-btn:hover, .resume-btn:focus-visible{
