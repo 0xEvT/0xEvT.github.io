@@ -429,7 +429,8 @@ a:focus-visible, [tabindex]:focus-visible{outline:2px solid var(--accent-hover);
 .cert-card .cert-issuer{color:var(--ink-muted); font-size:11px;}
 
 /* Contact */
-.contact-icons{display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:14px; margin-bottom:22px;}
+.contact-row{position:relative; display:flex; align-items:center; min-height:52px; margin-bottom:22px;}
+.contact-icons{display:flex; align-items:center; gap:14px;}
 .contact-icon{
   display:flex; align-items:center; justify-content:center;
   width:52px; height:52px; border-radius:12px;
@@ -445,6 +446,7 @@ a:focus-visible, [tabindex]:focus-visible{outline:2px solid var(--accent-hover);
   box-shadow:0 10px 26px var(--shadow), 0 0 0 1px color-mix(in srgb, var(--accent-heading) 30%, transparent);
 }
 .resume-btn{
+  position:absolute; left:50%; top:50%; transform:translate(-50%, -50%);
   display:inline-flex; align-items:center;
   padding:13px 24px; border-radius:12px;
   background:var(--accent-heading); color:var(--bg);
@@ -454,7 +456,7 @@ a:focus-visible, [tabindex]:focus-visible{outline:2px solid var(--accent-hover);
   transition:transform .15s ease, box-shadow .15s ease, opacity .15s ease;
 }
 .resume-btn:hover, .resume-btn:focus-visible{
-  transform:translateY(-4px); opacity:.9;
+  transform:translate(-50%, calc(-50% - 4px)); opacity:.9;
   box-shadow:0 10px 26px var(--shadow), 0 0 0 1px color-mix(in srgb, var(--accent-heading) 45%, transparent);
 }
 html{scroll-behavior:smooth;}
