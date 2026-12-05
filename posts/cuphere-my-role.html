@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CupHere &mdash; My Role: Security, Audit &amp; Launch Infrastructure &mdash; 0xEvT</title>
+<meta name="description" content="My contribution to CupHere, a location-based coffee-meetup web app: application and code security audit, access-control fix, secrets review, landing page, domains and email security.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%98%95%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<div class="sticky-nav">
+  <header class="site-header wrap">
+    <a class="brand" href="/">0x<span>EvT</span></a>
+    <nav class="site-nav">
+      <a href="/#projects">Projects</a>
+      <a href="https://github.com/0xEvT" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+</div>
+
+<div class="wrap">
+
+  <header class="hero">
+    <p class="kicker">Featured project &middot; Independent product &middot; Public release coming soon</p>
+    <h1>CupHere &mdash; My Role</h1>
+    <p class="dek">A location-based web app for finding and coordinating nearby coffee meetups &mdash; geolocation, Supabase Auth, real-time meeting updates, CI/CD with GitHub Actions. Built together with <a href="https://github.com/Svitovan" target="_blank" rel="noopener">Ale&scaron; Jan&aacute;&ccaron;ek</a> (frontend &amp; app code).</p>
+  </header>
+
+  <main>
+    <section id="my-role">
+      <h2>Security, audit &amp; launch infrastructure</h2>
+      <ul class="role-list">
+          <li><strong>Application &amp; code security audit</strong> &mdash; static review of the codebase and database policies, followed by dynamic testing on an isolated Supabase test stand: reproduced 9 findings as proof-of-concepts, rated them by real production impact.</li>
+          <li><strong>Found and fixed a critical access-control issue</strong> before launch &mdash; wrote the database migration plus an automated CI privilege test, validated exploit &rarr; blocked / legitimate use &rarr; still works.</li>
+          <li><strong>Secrets &amp; configuration review</strong> &mdash; checked production secret handling and git history for leaked credentials.</li>
+          <li><strong>Pre-launch landing page &amp; waitlist</strong> &mdash; double opt-in, GDPR-compliant privacy policy (EN/CS/RU), channel tracking and short links for marketing.</li>
+          <li><strong>Domains &amp; email security</strong> &mdash; DNS for 7 domains via Cloudflare, 301 redirects, SPF/DMARC hardening.</li>
+          <li><strong>Remediation planning</strong> &mdash; turned findings into prioritized GitHub issues and fix PRs; co-created the CupHere brand.</li>
+        </ul>
+      <p><a href="https://cuphere.com" target="_blank" rel="noopener">Visit cuphere.com &rarr;</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="/#projects">&larr; Back to Projects</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

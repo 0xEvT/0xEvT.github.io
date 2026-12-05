@@ -349,11 +349,23 @@ a:focus-visible, [tabindex]:focus-visible{outline:2px solid var(--accent-hover);
 }
 .investigation-card:hover h3, .investigation-card:focus-visible h3{color:var(--accent-hover);}
 .investigation-card p{color:var(--ink-muted); font-size:14.5px; margin:0 0 14px; flex:1;}
-.investigation-card .tags{margin-bottom:14px;}
+.investigation-card .tags{margin-bottom:14px; display:flex; flex-wrap:wrap; gap:6px;}
+.investigation-card .tag{
+  display:inline-block; font-size:11.5px; line-height:1.5;
+  font-family:ui-monospace,"SF Mono","Cascadia Code",Menlo,Consolas,monospace;
+  padding:2px 9px; border-radius:20px;
+  background:var(--accent-confirm-bg); color:var(--accent-confirm);
+  border:1px solid color-mix(in srgb, var(--accent-confirm) 35%, transparent);
+}
 .investigation-card.featured{grid-column:1 / -1; border-width:2px; border-color:color-mix(in srgb, var(--accent-confirm) 60%, var(--border));}
-.investigation-card .coauthor{font-size:13.5px; margin:0 0 12px; flex:0;}
-.investigation-card .coauthor a, .investigation-card a.cta{color:var(--accent-confirm); text-decoration:none;}
-.investigation-card .coauthor a:hover, .investigation-card a.cta:hover{color:var(--accent-hover); text-decoration:underline;}
+.investigation-card p a{color:var(--accent-confirm); text-decoration:none;}
+.investigation-card p a:hover{text-decoration:underline;}
+.investigation-card .role-title{color:var(--ink); font-weight:700; margin:0 0 6px; flex:0;}
+.investigation-card .role-list{color:var(--ink-muted); font-size:14.5px; margin:0 0 14px; padding-left:20px;}
+.investigation-card .role-list li{margin:0 0 6px;}
+.investigation-card .role-list strong{color:var(--ink);}
+.investigation-card a.cta{color:var(--accent-confirm); text-decoration:none;}
+.investigation-card a.cta:hover{color:var(--accent-hover); text-decoration:underline;}
 .investigation-card .cta{
   font-family:ui-monospace,"SF Mono","Cascadia Code",Menlo,Consolas,monospace;
   font-size:13px; font-weight:700; color:var(--accent-confirm);
